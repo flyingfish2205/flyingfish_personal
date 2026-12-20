@@ -8,7 +8,7 @@
         "@11ty/eleventy": "^3.1.6",
         "@11ty/eleventy-plugin-pug": "^1.0.0",
         "@11ty/eleventy-upgrade-help": "^3.0.2",
-        "rimraf": "^5.0.7",
+        "rimraf": "^6.1.4",
         "victormono": "^1.5.6"
     }
 }
